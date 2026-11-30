@@ -20,7 +20,7 @@ Android에서 쓸 수 있는 OpenGL 최신 버전은 **OpenGL ES 3.2**(Android 7
 - 화면 왼쪽 위에 실제 GL 버전과 GPU 이름을 표시한다.
 
 **에뮬레이터 주의:** Apple Silicon Mac의 Android 에뮬레이터(API 36)는 `-gpu host`에서 ES 3.0, `-gpu swiftshader_indirect`에서 ES 3.1을 제공한다. 두 경우 모두 3.2가 아니므로 이 앱은 **실기기**에서 실행해야 한다.
-오른쪽 스크린샷은 버전을 고정하기 전 `300 es`로 에뮬레이터에서 찍은 것이며, 셰이더 내용은 같다.
+오른쪽 스크린샷은 실기기(Adreno 840, OpenGL ES 3.2)에서 찍은 것이다.
 
 ## 파일 구성
 
